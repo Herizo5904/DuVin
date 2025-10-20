@@ -1,0 +1,366 @@
+.liste-commandes {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .commande-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    padding: 10px 15px;
+    margin-bottom: 10px;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+  }
+  
+  .badge {
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+  }
+  
+  .badge.en-attente {
+    background-color: #fff3cd;
+    color: #856404;
+  }
+  
+  .badge.valide {
+    background-color: #d4edda;
+    color: #155724;
+  }
+  
+  .badge.rejete {
+    background-color: #f8d7da;
+    color: #721c24;
+  }
+  
+  /* ----------------------------------------Historique pop--------------- */
+  .react-confirm-alert-overlay {
+    background: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(3px);
+    z-index: 999;
+  }
+  
+  .custom-ui-mobile {
+    background: #fff;
+    border-radius: 16px;
+    padding: 20px;
+    width: 90%;
+    max-width: 360px;
+    text-align: center;
+    margin: 0 auto;
+    animation: popupFade 0.3s ease;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  }
+  
+  .custom-ui-mobile h1 {
+    font-size: 20px;
+    margin-bottom: 10px;
+  }
+  
+  .custom-ui-mobile p {
+    font-size: 16px;
+    color: #333;
+    margin-bottom: 20px;
+  }
+  
+  .btn-group-mobile {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .btn-cancel-mobile,
+  .btn-confirm-mobile {
+    padding: 12px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: none;
+    width: 100%;
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+  
+  .btn-cancel-mobile {
+    background-color: #f0f0f0;
+    color: #333;
+  }
+  
+  .btn-cancel-mobile:hover {
+    background-color: #e0e0e0;
+  }
+  
+  .btn-confirm-mobile {
+    background-color: #e74c3c;
+    color: white;
+  }
+  
+  .btn-confirm-mobile:hover {
+    background-color: #c0392b;
+  }
+  
+  @keyframes popupFade {
+    from {
+      opacity: 0;
+      transform: scale(0.95);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1);
+    }
+  } 
+
+
+
+  /* Général */
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+   
+    margin: 0;
+    padding: 0;
+  }
+  .bodyy{ 
+    background: #9ce4ae;
+    width: 25rem;
+  }
+  
+  h2, h3 {
+    margin-bottom: 10px;
+    color: #333;
+  }
+  
+  ul {
+    padding: 0;
+    list-style: none;
+  }
+  
+  /* Produits */
+  li {
+    background-color: #fff;
+    border-radius: 8px;
+    padding: 12px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    margin-bottom: 15px;
+    transition: transform 0.2s ease;
+  }
+  
+  li:hover {
+    transform: scale(1.01);
+  }
+  
+  li img {
+    border-radius: 6px;
+  }
+  
+  /* Boutons */
+  button {
+    height: 3rem;
+    width: 20rem;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    background-color: #030f1d;
+    color: white;
+    transition: background 0.2s ease;
+  }
+  
+  
+  button:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+  }
+  
+  /* Bouton danger */
+  /* button[style*="background-color: red"] {
+    background-color: #e74c3c !important;
+  }
+  
+  button[style*="background-color: red"]:hover {
+    background-color: #c0392b !important;
+  } */
+  
+  /* Panier */
+  input[type="number"] {
+    width: 50px;
+    padding: 4px;
+    margin-left: 10px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+  }
+  
+  /* Badge Statut */
+  .badge {
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 13px;
+    font-weight: bold;
+    text-transform: capitalize;
+  }
+  
+  .badge.en-attente {
+    background-color: #f1c40f;
+    color: #fff;
+  }
+  
+  .badge.valide {
+    background-color: #2ecc71;
+    color: #fff;
+  }
+  
+  .badge.rejete {
+    background-color: #e74c3c;
+    color: #fff;
+  }
+  
+  /* Pagination */
+  .pagination {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 15px;
+  }
+  
+  .pagination button {
+    background-color: #ddd;
+    color: #333;
+  }
+  
+  .pagination button.active {
+    background-color: #2d89ef;
+    color: white;
+  }
+  
+  /* Confirmation Custom */
+  .custom-ui-mobile {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    max-width: 300px;
+    margin: auto;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  }
+  
+  .custom-ui-mobile h1 {
+    font-size: 18px;
+    margin-bottom: 10px;
+  }
+  
+  .btn-group-mobile {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+  }
+  
+  .btn-confirm-mobile {
+    background-color: #2ecc71;
+    color: white;
+  }
+  
+  .btn-cancel-mobile {
+    background-color: #e74c3c;
+    color: white;
+  }
+  
+  /* Responsive */
+  @media screen and (max-width: 600px) {
+    li {
+      flex-direction: column !important;
+      align-items: flex-start !important;
+    }
+  
+    li img {
+      margin-bottom: 10px;
+    }
+  
+    button {
+      /* width: 50%; */
+      width: 15rem;
+      height: 2.5rem;
+      /* margin-top: 5px; */
+    } 
+   
+    .btn-group-mobile {
+      flex-direction: column;
+      gap: 10px;
+    }
+  
+    .btn-group-mobile button {
+      width: 100%;
+    }
+  }
+  .btnproduit{
+    background-color: rgb(7, 1, 32);
+    height: 2.5rem;
+    width: 15rem;
+    margin-left: 3.5rem;
+  }
+  .panier{ 
+    text-align: center;
+    font-size: 1.4rem;
+    color: #13021b;
+  }
+  .message{ 
+    text-align: center;
+    font-size: 1.6rem;
+    color: #13021b;
+  }
+  .textpanier{ 
+    text-align: center;
+    font-size: 1rem;
+    color: #13021b;
+  }
+  .mescommande{ 
+    text-align: center;
+    font-size: 1.4rem;
+    color: #08010cee;
+    /* text-decoration: underline; */
+  }
+  .select{ 
+    border: solid 1px transparent;
+    border-radius:5px;
+    padding:3px;
+    margin: 2px;
+    text-align: center;
+    font-size:13px;
+  }
+  .option{ 
+    border: solid 1px cadetblue;
+    border-radius: 2px;
+    color: #fdfaff;
+    background: #13021b;
+    /* background: #d4edda; */
+  }
+  /* ----------------------------------------- */
+  .btnretirer{ 
+    margin-left: 3.2rem;
+    text-align: center;
+   
+  }
+  .btnvalidecommande{ 
+    margin-left: 4rem;
+    text-align: center;
+  }
+  .containerbtnvalide{ 
+    padding: 15px 0;
+   
+  }
+  .btnviderpanier{ 
+    background: #c0392b;
+    margin-left: 4rem;
+    color: white;
+  }
+  .TotalPrix{
+    font-size: 1.3rem;
+    color: #c0392b;
+  }
+  .listeUl{ 
+     background:#d4edda;
+ 
+  }
+  .containerBtnRetirer{ 
+    line-height: 2rem;
+    padding: 2rem;
+    border: solid 1px black;
+  }

@@ -1,0 +1,94 @@
+ /* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f7f9fa;
+    color: #333;
+  }
+  
+  /* Conteneur du formulaire */
+  .register-containers {
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: 15px;
+    border: 2px solid #ddd; 
+    max-width: 480px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-top: 5px solid #343638;
+    border-bottom: 5px solid #343638;
+    border-right-color: 5px solid #343638;
+    margin: auto;
+    /* padding: 2rem; */
+    text-align: center;
+  }
+  
+  /* Titre */
+  .titleCompte {
+    text-align: center;
+    font-size: 22px;
+    margin-bottom: 20px;
+    color: #2c3e50;
+  }
+  
+  /* Champs */
+  form input {
+    width: 100%;
+    padding: 14px 12px;
+    margin-bottom: 16px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: border 0.2s ease-in-out;
+  }
+  
+  form input:focus {
+    border-color: #3498db;
+    outline: none;
+  }
+  
+  /* Bouton */
+  form button {
+    width: 100%;
+    padding: 14px;
+    background-color: #1a2233ee;
+    color: white;
+    font-weight: bold;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+  }
+  
+  form button:hover {
+    background-color: #1a2233ee;
+  }
+  
+  /* Responsive Android-friendly */
+  @media screen and (max-width: 480px) {
+    .register-containers {
+      margin: 20px 10px;
+      padding: 20px 15px;
+    }
+  
+    .titleCompte {
+      font-size: 20px;
+    }
+  
+    form input {
+      padding: 12px;
+      font-size: 15px;
+    }
+  
+    form button {
+      padding: 12px;
+      font-size: 15px;
+    }
+  }
+  
+

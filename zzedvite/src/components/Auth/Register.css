@@ -1,0 +1,118 @@
+
+ 
+
+
+
+  .register-container {
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: 15px;
+    border: 2px solid #ddd; 
+    padding: 30px; 
+    max-width: 450px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-top: 5px solid #343638;
+    border-bottom: 5px solid #343638;
+    border-right-color: 5px solid #343638;
+    margin: auto;
+    padding: 1rem;
+    text-align: center;
+ 
+  }
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f1f1f1;
+    color: #333;
+  }
+  
+  /* Conteneur du formulaire */
+  
+  
+  /* Titre */
+  .titleCompte {
+    text-align: center;
+    font-size: 22px;
+    margin-bottom: 20px;
+    color: #2c3e50;
+  }
+  
+  /* Champs */
+  form input {
+    width: 100%;
+    padding: 14px 12px;
+    margin-bottom: 16px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: 0.2s ease-in-out;
+  }
+  
+  /* Effet focus */
+  form input:focus {
+    border-color: #3498db;
+    outline: none;
+  }
+  
+  /* Bouton */
+  .btn-register {
+    width: 100%;
+    padding: 14px;
+    background-color: #050f16;
+    color: white;
+    font-weight: bold;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s ease;
+  }
+  
+  .btn-register:hover {
+    background-color: #2980b9;
+  }
+  
+  /* Lien vers login */
+  form + p {
+    margin-top: 14px;
+    text-align: center;
+    font-size: 14px;
+  }
+  
+  form + p a {
+    color: #3498db;
+    text-decoration: none;
+  }
+  
+  /* Responsive ultra clean pour tous les téléphones Android */
+  @media screen and (max-width: 480px) {
+    .register-container {
+      margin: 20px 10px;
+      padding: 20px 15px;
+    }
+  
+    .titleCompte {
+      font-size: 20px;
+    }
+  
+    form input {
+      padding: 12px;
+      font-size: 15px;
+    }
+  
+    .btn-register {
+      padding: 12px;
+      font-size: 15px;
+    }
+  
+    form + p {
+      font-size: 13px;
+    }
+  }
+  

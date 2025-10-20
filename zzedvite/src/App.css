@@ -1,0 +1,107 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.loading{ 
+  background-image: url('../public/images/image8.jpg');
+  /* width: 20rem;
+  height: 20rem; */
+  width: 15rem;
+  height: 15rem;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  border-radius: 100%;
+}
+.loadingimg{ 
+  text-align: center;
+  margin: auto;
+  width: 15rem;
+  height: 15rem;
+}
+.block{ 
+  font-size: 2rem;
+  color: rgb(196, 196, 197);
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  text-align: center;
+  position: relative;
+  top: 10rem;
+  z-index: 100;
+  overflow: hidden;
+ 
+}
+.btnLogout{
+  width: 20rem;
+  height: 3rem;
+  border-radius: 8px;
+}
+/* ----------------------------------------- */
+
+/* ------------------------------------------------ */
+/* Carousel container */
+.carousel-container {
+  /* width: 100%; */
+  height: 430px; /* Hauteur fixe de l'image, peut être ajustée selon les besoins */
+  overflow: hidden;
+  position: relative;
+}
+
+/* Images du carousel */
+.carousel-images {
+  display: flex;
+  transition: transform 0.5s ease-in-out; 
+}
+
+/* Chaque image doit prendre toute la largeur du carousel */
+.carousel-image {
+  width: 100%;
+  height: 28rem;
+  object-fit: cover;
+  border-radius: 8px;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  position: relative;
+  top: -5rem;
+}
+
+/* Pagination - les petits points */
+.carousel-dots {
+  position: absolute;
+  bottom: 7rem;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  margin: 0 5px;
+  border-radius: 50%;
+  background-color: #ccc;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  justify-content: center;
+  align-items: center;
+}
+
+.dot.active {
+  background-color: #fff; /* Le point actif est blanc */
+}
+
+/* -----------------------------zeddddd--------------- */
+
+/* ------------------------- */
+
